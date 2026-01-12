@@ -6,21 +6,21 @@ This project is a simple example that demonstrates how to integrate authenticati
 
 # Preview
 <div> 
- <img src="screnshot/ss1.png" width="25%">
- <img src="screnshot/ss2.png" width="25%"> 
+ <img src="screenshots/ss1.png" width="25%">
+ <img src="screenshots/ss2.png" width="25%"> 
 </div>
-  
+
 # Use Cases
 
 A simple application that shows how users can add authentication (login with PIN) to their watch applications.
 
 # Tech Stack
 Languages: ArkTS
-Frameworks: HarmonyOS SDK 5.1.0(18)
+Frameworks: HarmonyOS SDK 5.0.4(16)
 Tools: DevEco Studio Vers 5.1.0.842
 Libraries: @kit.ArkUI, @kit.Authentication
 
-# Project Directory
+# Directory Structure
 
 ```
 │
@@ -55,10 +55,10 @@ Libraries: @kit.ArkUI, @kit.Authentication
 ```
 
 # Constraints and Restrictions
-## Suported Devices 
+## Suported Devices
 Huawei Watch 5
 
-# LICENSE
+# License
 
-AuthenticationLitCodelab is distributed under the terms of the MIT License.
-See the <a href="https://codehub-g.huawei.com/hms---turkey-dtse-branch/Harmony_OS_Next_Target/Codelab/Wearable/AuthenticationKitCodelab/files?ref=master&filePath=LICENSE&isFile=true">LICENSE</a> for more information.
+AuthenticationKitCodelab is distributed under the terms of the MIT License.
+See the [LICENSE](./LICENSE) for more information.
